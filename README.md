@@ -1,8 +1,8 @@
 # The End Is Nigh: Funniest Doomsday Prediction
 
-[![Bounty](https://make.fun/badge/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
-[![Rank](https://make.fun/badge/rank/muhamadfajar160299-ctrl/makefun-entry-doomsday-20261204)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
-[![Reward](https://make.fun/badge/reward/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
+[![Bounty](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
+[![Rank](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/muhamadfajar160299-ctrl/makefun-entry-doomsday-20261204/rank.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
+[![Reward](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/muhamadfajar160299-ctrl/makefun-entry-doomsday-20261204/reward.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
 
 One line naming the day the world ends, with a short funny reason — [The End Is Nigh: Funniest Doomsday Prediction](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b).
 
